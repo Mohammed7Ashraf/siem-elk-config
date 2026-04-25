@@ -1,0 +1,21 @@
+# Environment variables (NEVER commit real passwords)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker volumes
+elasticsearch_data/
+kibana_data/
+filebeat_data/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
